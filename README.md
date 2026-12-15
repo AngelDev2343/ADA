@@ -7,7 +7,7 @@ Angel Dev Arcade es un arcade en el navegador: un menú tipo consola desde el qu
 Hechos por mí:
 
 - **Pool**: bola 8 en 3D contra la CPU, con tres niveles, efecto en la blanca, vista superior o libre y tiempo para tirar.
-- **Ajedrez**: juega contra la CPU en tres niveles, con reloj opcional.
+- **Ajedrez**: juega contra la CPU en tres niveles, con reloj opcional. Basado en la versión de Eduardo Zardo (licencia MIT), modificada por mí.
 - **Zombie Invasion**: defiende el cerebro de las hordas de zombies; los disparos a la cabeza valen doble.
 - **Meteor Maps**: lanza meteoritos sobre el mapa y deja tu cráter.
 - **Explodes The Planet**: un solo botón y una sola misión, hacer explotar el planeta.
