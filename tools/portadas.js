@@ -7,18 +7,7 @@ const path = require("path");
 const T = 512;
 const MARGEN = 44;
 
-const PORTADAS = [
-    { archivo: "eaglercraft", titulo: "EAGLERCRAFT", fondo: ["#1b2a12", "#080b06"], texto: "#7ed957", sombra: "#2c4a19", acento: "#a0703c", patron: "pixeles" },
-    { archivo: "simpsons-hit-and-run", titulo: "THE SIMPSONS: HIT & RUN", fondo: ["#12223d", "#060a13"], texto: "#ffd90f", sombra: "#6e5300", acento: "#3fa9f5", patron: "franjas" },
-    { archivo: "street-fighter-3", titulo: "STREET FIGHTER III", fondo: ["#3a0b0b", "#0c0303"], texto: "#ff5a1f", sombra: "#561300", acento: "#ff2a2a", patron: "rayos" },
-    { archivo: "kof-2002", titulo: "KOF 2002", fondo: ["#0b1d3a", "#04070f"], texto: "#4cc3ff", sombra: "#0d3b66", acento: "#f2c14e", patron: "rombos" },
-    { archivo: "bloody-roar", titulo: "BLOODY ROAR", fondo: ["#2a0410", "#070103"], texto: "#ff2d55", sombra: "#550013", acento: "#ff2d55", patron: "cortes" },
-    { archivo: "simpsons-arcade", titulo: "THE SIMPSONS ARCADE", fondo: ["#2b1450", "#0b0516"], texto: "#ffb627", sombra: "#5a3a00", acento: "#c38bff", patron: "puntos" },
-    { archivo: "escape-road", titulo: "ESCAPE ROAD", fondo: ["#ffcc1f", "#f2a900"], texto: "#ffffff", sombra: "#6b3f00", acento: "#8a5a00", patron: "carretera" },
-    { archivo: "car-soccer", titulo: "CAR SOCCER", fondo: ["#0c3a2a", "#03110c"], texto: "#ff9f1c", sombra: "#5a3300", acento: "#ffffff", patron: "cancha" },
-    { archivo: "fireboy-watergirl", titulo: "FIREBOY & WATERGIRL", fondo: ["#3a1208", "#071c29"], texto: "#ffffff", sombra: "#000000", acento: "#ff6a2b", acento2: "#36b6ff", colores: { FIREBOY: "#ff6a2b", WATERGIRL: "#36b6ff" }, patron: "mitades" },
-    { archivo: "flappy-bird", titulo: "FLAPPY BIRD", fondo: ["#0f2a44", "#06111c"], texto: "#ffd23f", sombra: "#6b4e00", acento: "#5fd35a", patron: "barras" },
-];
+const PORTADAS = [];
 
 // Letras de 5x7 píxeles, filas de arriba abajo
 const LETRAS = {

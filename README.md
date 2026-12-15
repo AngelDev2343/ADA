@@ -13,22 +13,6 @@ Hechos por mí:
 - **Explodes The Planet**: un solo botón y una sola misión, hacer explotar el planeta.
 - **8 Ball Magic**: hazle una pregunta a la bola mágica y descubre su respuesta.
 
-De terceros, cargados desde sus propios sitios (por iframe o abriendo su página):
-
-- **Eaglercraft**: construye y explora, eligiendo entre la versión 26.2, la 1.12.2 o la clásica 1.8.8.
-- **The Simpsons: Hit & Run**: el clásico de conducción y aventura por Springfield.
-- **Street Fighter III: 3rd Strike**: peleas de arcade.
-- **KOF 2002: Magic Plus II**: peleas por equipos de 3.
-- **Bloody Roar**: peleas en 3D donde puedes transformarte en bestia.
-- **The Simpsons Arcade**: recorre Springfield a golpes con Homero, Marge, Bart o Lisa.
-- **Car Soccer**: fútbol con autos.
-
-De terceros, con una copia incluida en este repositorio:
-
-- **Escape Road**: huye de la policía al volante el mayor tiempo posible.
-- **Fireboy & Watergirl**: resuelve el Templo del Bosque en equipo con fuego y agua.
-- **Flappy Bird**: vuela entre las tuberías sin chocar.
-
 ## Aviso sobre juegos de terceros
 
 ADA no aloja los juegos que se cargan desde otros sitios: solo los muestra dentro de un iframe o abre su página. ADA no está afiliado, patrocinado ni respaldado por los dueños de esos juegos. Todas las marcas, nombres y personajes pertenecen a sus respectivos propietarios. Las portadas de esos juegos en el menú son diseños propios hechos solo con texto y formas.

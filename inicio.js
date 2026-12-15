@@ -24,7 +24,7 @@
     boton.textContent = "INICIO";
     boton.title = "Volver al menú (botón Home del control)";
 
-    // fuera del <body>: Minecraft reutiliza o borra lo que hay en él al arrancar
+    // fuera del <body>: algunos juegos reutilizan o borran lo que hay en él al arrancar
     (function vigilar() {
         if (!boton.isConnected) document.documentElement.append(estilo, boton);
         for (const pad of navigator.getGamepads?.() || []) if (pad?.buttons[16]?.pressed) return volver();
